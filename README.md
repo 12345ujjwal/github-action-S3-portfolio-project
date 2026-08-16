@@ -40,7 +40,7 @@ portfolio/
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/12345ujjwal/github-action-S3-portfolio-project.git
 ```
 
 Navigate to the project directory:
